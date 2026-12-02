@@ -162,7 +162,7 @@ timeline
 <!-- ===================== EXPERIENCE ===================== -->
 ## 💼 Experience
 
-**Sales & Marketing Associate** · *Polosoft Technologies* · June 2025 – Jan 2026
+**Business Development Executive** · *Polosoft Technologies* · June 2025 – Jan 2026
 
 - 💰 Closed a **₹1.80 lakh** project deal with an Indian company and a **$500** partnership deal with a US-based client through outbound calling and consultative selling
 - 📞 Made **100+ outbound calls daily** to US-based clients across hotel and data-driven industries
